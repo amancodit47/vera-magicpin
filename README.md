@@ -513,9 +513,4 @@ A: The composer is stateless. Use any number of Gunicorn workers, or deploy to s
 
 ---
 
-## Contact
-
-**Team**: MagicPin Vera  
-**Email**: vera@magicpin.com  
-**Version**: 1.0.0  
-**Last Updated**: May 2, 2026
+**Last Updated**: May 3, 2026
